@@ -1,0 +1,6 @@
+{
+  "name": "Pasapalabra 3D",
+  "description": "An interactive 3D Pasapalabra word learning game from Armenian to Spanish, featuring word queries, hints, and Armenian translations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
